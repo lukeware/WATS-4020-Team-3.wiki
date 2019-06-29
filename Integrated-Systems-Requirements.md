@@ -1,7 +1,8 @@
 **Requirement Set Name:** Integrated Systems
 
 **Description:** This is a requirements document for integrated, 3rd party technologies that are going to be involved in this project. The technologies projected to be involved include both APIs and component systems. They are being outlined here to facilitate cooperation and discussion between team members and for project planning purposes.
-Requirements
+
+**Requirements**
 
 * Implement the Disqus plug-in to enable a comments system beneath each displayed poem.
 Make use of the Disqus auto-moderating function to allow only appropriate (non-span and non-offensive) comments to be displayed.

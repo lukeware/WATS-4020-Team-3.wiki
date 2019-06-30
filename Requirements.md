@@ -13,8 +13,10 @@ Want to contribute? Thanks! Use the [[Requirements Template | requirements-templ
 **Requirements Documents:**
 
 * [[Server Requirements | server-requirements]]
-* [[Integrated Sysems Requirements | Integrated-Systems-Requirements]]
+* [[Integrated Systems Requirements | Integrated-Systems-Requirements]]
+* [[User Profile Requirements | User-Profile-Requirements]]
 * [[Content Presentation Requirements | Content-Presentation-Requirements]]
+* [[Accessibility Support Requirements | Accessibility-Support-Requirements]]
 
 ## User Stories
 Please use the User Story Template to submit user stories and link them here.

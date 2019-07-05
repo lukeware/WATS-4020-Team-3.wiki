@@ -26,3 +26,4 @@ Please use the User Story Template to submit user stories and link them here.
 * [[Responsive Page| user-story:-responsive-page]]
 * [[Featured Content| user-story:-featured-content]]
 * [[Color Contrast | user-story:-color-contrast]]
+* [[Links | user-story:-links]]

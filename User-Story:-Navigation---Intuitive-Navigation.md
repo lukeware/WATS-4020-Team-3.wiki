@@ -3,6 +3,6 @@
 **Estimated Size:** TBD
 
 **Acceptance Criteria:**
-Navigation bar should be easily accessible (accessible most of the time; able to 'expand' if contracted)
-Navigation bar should have consistent behavior throughout the site
-Navigation bar should have clear and working links
+* Navigation bar should be easily accessible (accessible most of the time; able to 'expand' if contracted)
+* Navigation bar should have consistent behavior throughout the site
+* Navigation bar should have clear and working links

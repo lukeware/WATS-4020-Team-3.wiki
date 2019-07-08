@@ -1,8 +1,8 @@
-Story: As a moderator of the website, I want to be able to make sure that user comments are appropriate so that user created content doesn’t bring down the tone of the website. 
+**Story:** As a moderator of the website, I want to be able to make sure that user comments are appropriate so that user created content doesn’t bring down the tone of the website. 
 
-Estimated Size: TBD Week 3 
+**Estimated Size:** TBD Week 3 
 
-Acceptance Criteria: 
+**Acceptance Criteria:** 
 
 * Let the users report user comments that users feel might be inappropriate. 
 

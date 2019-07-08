@@ -1,4 +1,4 @@
-**Story: **As an administrator of the website, I want to run Google Analytics, so that I can monitor site traffic sources, bounce rates, and other exciting statistics. 
+**Story:** As an administrator of the website, I want to run Google Analytics, so that I can monitor site traffic sources, bounce rates, and other exciting statistics. 
 
 **Estimated Size:** TBD Week 3 
 

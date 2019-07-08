@@ -2,7 +2,7 @@
 
 **Estimated Size:** TBD Week 3 
 
-**Acceptance Criteria: **
+**Acceptance Criteria:**
 
 * Create a shared Google Analytics account between all relevant stakeholders for the project. 
 

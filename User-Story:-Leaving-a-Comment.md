@@ -1,8 +1,8 @@
-Story: As a visitor viewing a poem, I want to leave a comment, so that other visitors to the poem’s page can share my thoughts about the poem. 
+**Story:** As a visitor viewing a poem, I want to leave a comment, so that other visitors to the poem’s page can share my thoughts about the poem. 
 
-Estimated Size: TBD Week 3 
+**Estimated Size:** TBD Week 3 
 
-* Acceptance Criteria: 
+**Acceptance Criteria:** 
 
 * Let the user login to the comment system using either their Google or Facebook account. 
 

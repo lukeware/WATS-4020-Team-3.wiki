@@ -1,8 +1,8 @@
-Story: As an administrator of the website, I want to run Google Analytics, so that I can monitor site traffic sources, bounce rates, and other exciting statistics. 
+**Story: **As an administrator of the website, I want to run Google Analytics, so that I can monitor site traffic sources, bounce rates, and other exciting statistics. 
 
-Estimated Size: TBD Week 3 
+**Estimated Size:** TBD Week 3 
 
-Acceptance Criteria: 
+**Acceptance Criteria: **
 
 * Create a shared Google Analytics account between all relevant stakeholders for the project. 
 

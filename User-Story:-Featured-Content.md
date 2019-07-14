@@ -1,6 +1,7 @@
 **Story:** As a User I want to be able to quickly identify and differentiate the main poem with the supplemental, so that I can read the featured content.
 
-**Estimated Size:** TBD week 3
+**Estimated Size:** 
+Shure: sm
 
 **Acceptance Criteria:**
 

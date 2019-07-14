@@ -1,6 +1,6 @@
 **Story:** As a User I want to be able to see and click on links, so that I can go the the original sources and other resources available..
 
-**Estimated Size:** Shure: sm
+**Estimated Size:** Shure: sm; Jonathan: sm
 
 **Acceptance Criteria:**
 

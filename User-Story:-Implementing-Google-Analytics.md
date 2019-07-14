@@ -1,6 +1,6 @@
 **Story:** As an administrator of the website, I want to run Google Analytics, so that I can monitor site traffic sources, bounce rates, and other exciting statistics. 
 
-**Estimated Size:** Shure: sm/md; Jonathan: md
+**Estimated Size:** Shure: sm/md; Jonathan: md; Travis: md
 
 **Acceptance Criteria:**
 

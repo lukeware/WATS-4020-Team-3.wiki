@@ -1,7 +1,6 @@
 **Story:** As a user, I want to give suggestions to the site, so that the site can be improved.  
 
-**Estimated Size:** TBD
-
+**Estimated Size:** Shure: sm
 **Acceptance Criteria:**
 * Site has some means of getting feedback from users
 * Site has a contact section or information

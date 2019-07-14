@@ -1,6 +1,6 @@
 **Story:** As a visitor viewing a poem, I want to leave a comment, so that other visitors to the poem’s page can share my thoughts about the poem. 
 
-**Estimated Size:** TBD Week 3 
+**Estimated Size:** Shure: sm
 
 **Acceptance Criteria:** 
 

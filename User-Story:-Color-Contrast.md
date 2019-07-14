@@ -1,6 +1,7 @@
 **Story:** As a User who is color blind I want to be able to look at a page with high color contrast, so that I can enjoy visiting the page and not have to worry about missing out on content.
 
-**Estimated Size:** TBD week 3
+**Estimated Size:**
+Shure: md
 
 **Acceptance Criteria:**
 

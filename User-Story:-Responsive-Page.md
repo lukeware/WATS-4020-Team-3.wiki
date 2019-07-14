@@ -1,6 +1,6 @@
 **Story:** As a User I want to be able to see content on different screen sizes, so that I can enjoy visiting the page on any device.
 
-**Estimated Size:** Shure: sm(via Bootstrap)
+**Estimated Size:** Shure: sm(via Bootstrap); Jonathan: sm
 
 **Acceptance Criteria:**
 

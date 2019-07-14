@@ -1,6 +1,6 @@
 **Story:** As a visitor to the website, I want to see images that match the poetry’s themes, so that I am presented with an aesthetically pleasing experience. 
 
-**Estimated Size:** Shure: md; Jonathan: md
+**Estimated Size:** Shure: md; Jonathan: md; Travis; md
 
 **Acceptance Criteria:** 
 

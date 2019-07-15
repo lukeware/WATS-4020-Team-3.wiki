@@ -1,6 +1,6 @@
 **Story:** As a visitor viewing a poem, I want to leave a comment, so that other visitors to the poem’s page can share my thoughts about the poem. 
 
-**Estimated Size:** Shure: sm; Jonathan: sm; Travis: sm
+**Estimated Size:** Shure: sm; Jonathan: sm; Travis: sm; Amanda: sm
 
 **Acceptance Criteria:** 
 

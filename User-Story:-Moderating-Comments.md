@@ -1,6 +1,6 @@
 **Story:** As a moderator of the website, I want to be able to make sure that user comments are appropriate so that user created content doesn’t bring down the tone of the website. 
 
-**Estimated Size:** Shure: md; Jonathan md; Travis: md
+**Estimated Size:** Shure: md; Jonathan md; Travis: md; Amanda: md
 
 **Acceptance Criteria:** 
 
